@@ -1,5 +1,5 @@
-fastapi==0.162.*
-uvicorn[standard]==0.54.*
+fastapi==0.165.*
+uvicorn[standard]==0.55.*
 librouteros==4.2.2
 ruamel.yaml==0.19.*
 netaddr==1.3.*
